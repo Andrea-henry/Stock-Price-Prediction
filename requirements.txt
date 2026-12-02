@@ -1,0 +1,8 @@
+Flask
+Flask-Login
+numpy
+pandas
+yfinance
+scikit-learn
+tensorflow
+matplotlib
